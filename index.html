@@ -14,7 +14,7 @@
       --green: #9cff6e;
       --green-dim: #5fbd49;
       --text: #e1eee4;
-      --muted: #91a397;
+      --muted: #a8b8ad;
       --border: #26382c;
       --yellow: #e7d879;
     }
@@ -36,6 +36,7 @@
       color: var(--text);
       font-family: "Courier New", Courier, monospace;
       line-height: 1.7;
+      letter-spacing: 0;
       overflow-x: hidden;
     }
 
@@ -71,7 +72,6 @@
       border-bottom: 1px solid var(--border);
       display: flex;
       align-items: center;
-      justify-content: space-between;
       gap: 12px;
     }
 
@@ -99,16 +99,11 @@
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
-    }
-
-    .terminal-status {
-      color: var(--green);
-      font-size: 0.72rem;
-      flex-shrink: 0;
+      flex: 1;
     }
 
     .terminal-body {
-      padding: clamp(20px, 5vw, 48px);
+      padding: clamp(18px, 4vw, 40px);
     }
 
     .prompt {
@@ -289,6 +284,7 @@
     .about-copy {
       color: var(--muted);
       max-width: 780px;
+      line-height: 1.6;
     }
 
     .about-copy strong {
@@ -365,6 +361,7 @@
     .project-card > p {
       color: var(--muted);
       font-size: 0.84rem;
+      line-height: 1.6;
       margin-bottom: 16px;
     }
 
@@ -396,6 +393,7 @@
     .project-details {
       color: var(--muted);
       font-size: 0.82rem;
+      line-height: 1.6;
       padding-top: 12px;
       animation: fadeIn 0.25s ease;
     }
@@ -484,6 +482,7 @@
         opacity: 0;
         transform: translateY(18px);
       }
+
       to {
         opacity: 1;
         transform: translateY(0);
@@ -511,10 +510,6 @@
         width: 190px;
       }
 
-      .profile-frame {
-        grid-row: 1;
-      }
-
       .skills-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
@@ -538,12 +533,8 @@
         font-size: 0.68rem;
       }
 
-      .terminal-status {
-        display: none;
-      }
-
       .terminal-body {
-        padding: 20px 15px;
+        padding: 18px 14px;
       }
 
       .hero {
@@ -554,8 +545,13 @@
         letter-spacing: -1px;
       }
 
-      .skills-grid {
-        grid-template-columns: 1fr;
+      .skill {
+        padding: 14px;
+      }
+
+      .skill p,
+      .project-card > p {
+        font-size: 0.82rem;
       }
 
       .section {
@@ -592,7 +588,6 @@
         </div>
 
         <div class="terminal-title">onesmus@portfolio: ~</div>
-        <div class="terminal-status">● online</div>
       </div>
 
       <div class="terminal-body">
@@ -628,11 +623,11 @@
 
               <div class="hero-actions">
                 <a class="terminal-button primary" href="#projects">
-                  <span>./view-work</span>
+                  ./view-work
                 </a>
 
                 <a class="terminal-button" href="#contact">
-                  <span>./contact-me</span>
+                  ./contact-me
                 </a>
               </div>
             </div>
@@ -839,7 +834,7 @@
 
         <footer>
           <div>© 2026 Onesmus</div>
-          <div><span>●</span> Built with purpose and a little terminal energy.</div>
+          <div><span>●</span> Built with purpose.</div>
         </footer>
 
       </div>
